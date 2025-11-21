@@ -1,0 +1,11 @@
+# Arquivos de sistema e temporários
+tmp/
+vendor/
+
+# Dados do Banco de Dados
+postgres-data/
+pgdata/
+
+# Credenciais e Configurações Locais
+docker-compose.yml
+.env
