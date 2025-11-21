@@ -8,4 +8,5 @@ pgdata/
 
 # Credenciais e Configurações Locais
 docker-compose.yml
+docker-compose.yaml
 .env
